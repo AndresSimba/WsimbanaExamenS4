@@ -28,6 +28,11 @@
     Source="logo_vertical_2020.png"
     WidthRequest="150"
     HeightRequest="150"/>
+            <Label
+                x:Name="lblusuarioLog"
+                TextColor="Green"
+                FontSize="20"
+                />
             <Label 
                 Text="DATOS PERSONALES"/>
             <Picker 

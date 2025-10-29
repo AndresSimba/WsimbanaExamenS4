@@ -7,6 +7,8 @@ public partial class vDos : ContentPage
     {
 
         InitializeComponent();
+        lblusuarioLog.Text = $"Usuario: {usuario}";
+
     }
 
     private async void btnCalcular_Clicked(object sender, EventArgs e)
