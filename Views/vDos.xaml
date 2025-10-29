@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="wsimbanaExamenS4.Views.vDos"
+             Title="vDos">
+    <!--Estilos implícitos-->
+    <ContentPage.Resources>
+        <Style TargetType="Label">
+            <Setter Property="FontSize" Value="20" />
+            <Setter Property="TextColor" Value="AntiqueWhite" />
+            <Setter Property="FontAttributes" Value="Bold" />
+        </Style>
+        <Style TargetType="Button">
+            <Setter Property="BackgroundColor" Value="Green"/>
+            <Setter Property="FontSize" Value="20"/>
+        </Style>
+    </ContentPage.Resources>
+    <ScrollView>
+        <VerticalStackLayout
+        Padding="20"
+        Spacing="20">
+
+            <Label 
+            Text="Vista Registro"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+            <Image
+    Source="logo_vertical_2020.png"
+    WidthRequest="150"
+    HeightRequest="150"/>
+            <Label 
+                Text="DATOS PERSONALES"/>
+            <Picker 
+            x:Name="pckIdentificacion"
+            Title="Seleccione una opción"
+            SelectedIndexChanged="pckIdentificacion_SelectedIndexChanged">
+                <Picker.Items>
+                    <x:String>CI</x:String>
+                    <x:String>RUC</x:String>
+                    <x:String>Pasaporte</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Entry
+                x:Name="txtDocumento"
+                Placeholder="Ingresa el número documento"
+                TextChanged="txtDocumento_TextChanged"
+            />
+
+            <Entry 
+            x:Name="txtNombres"
+            Placeholder="Ingresa los Nombres"
+            />
+
+            <Entry 
+            x:Name="txtApellidos"
+            Placeholder="Ingresa los Apellidos"
+            />
+
+            <DatePicker 
+            x:Name="pckdFecha"
+            />
+
+            <Entry 
+            x:Name="txtCorreo"
+            Placeholder="Ingresa el Correo"
+            Keyboard="Email"
+            />
+
+            <Entry 
+            x:Name="txtSalario"
+            Placeholder="Ingresa el Salario"
+            />
+
+            <Button 
+            x:Name="btnCalcular"
+            Text="Presentar calculo"
+            Clicked="btnCalcular_Clicked"
+            />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
