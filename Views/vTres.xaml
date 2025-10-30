@@ -19,11 +19,7 @@
     <ScrollView>
         <VerticalStackLayout
         Spacing="20"
-        Padding="20">
-            <Image
-Source="logo_vertical_2020.png"
-WidthRequest="150"
-HeightRequest="150"/>
+        Padding="20">|  
             <Grid 
          
       RowSpacing="20"
@@ -31,6 +27,7 @@ HeightRequest="150"/>
             >
 
                 <Grid.RowDefinitions>
+                    <RowDefinition/>
                     <RowDefinition/>
                     <RowDefinition/>
                     <RowDefinition/>
@@ -56,105 +53,113 @@ HeightRequest="150"/>
            Grid.Row="0"
            Grid.ColumnSpan="2"/>
 
-
-                <Label Text="tipo Documento:" 
-                   Style="{StaticResource EtiquetaNegrita}"
-                   Grid.Row="1" 
-                   Grid.Column="0" 
-                   FontAttributes="Bold"/>
-
-                <Label x:Name="lbltipoDocumento" 
-                   Grid.Row="1" 
-                   Grid.Column="1"/>
-
-
-                <Label Text="Número Documento:" 
-                   Style="{StaticResource EtiquetaNegrita}"
-                   Grid.Row="2" 
-                   Grid.Column="0" 
-                   FontAttributes="Bold"/>
-
-                <Label x:Name="lblDocumento" 
-                   
-                   Grid.Row="2" 
-                   Grid.Column="1"/>
-
-
                 <Label Text="Nombres:" 
                    Style="{StaticResource EtiquetaNegrita}"
-                   Grid.Row="3" 
+                   Grid.Row="1" 
                    Grid.Column="0" 
                    FontAttributes="Bold"/>
 
                 <Label x:Name="lblNombres" 
                    
-                   Grid.Row="3" 
+                   Grid.Row="1" 
                    Grid.Column="1"/>
 
 
                 <Label Text="Apellidos:" 
                    Style="{StaticResource EtiquetaNegrita}"
-                   Grid.Row="4" 
+                   Grid.Row="2" 
                    Grid.Column="0" 
                    FontAttributes="Bold"/>
 
                 <Label x:Name="lblApellidos" 
                    
+                   Grid.Row="2" 
+                   Grid.Column="1"/>
+
+
+                <Label Text="Edad:" 
+                   Style="{StaticResource EtiquetaNegrita}"
+                   Grid.Row="3" 
+                   Grid.Column="0" 
+                   FontAttributes="Bold"/>
+
+                <Label x:Name="lblEdad" 
+                   
+                   Grid.Row="3" 
+                   Grid.Column="1"/>
+
+                <Label Text="Fecha Regsitro:"
+                   Style="{StaticResource EtiquetaNegrita}"
+                   Grid.Row="4" 
+                   Grid.Column="0" 
+                   FontAttributes="Bold"/>
+
+                <Label x:Name="lblFecha"    
                    Grid.Row="4" 
                    Grid.Column="1"/>
 
 
-                <Label Text="Correo:" 
+                <Label Text="Pais:" 
                    Style="{StaticResource EtiquetaNegrita}"
                    Grid.Row="5" 
                    Grid.Column="0" 
                    FontAttributes="Bold"/>
 
-                <Label x:Name="lblCorreo" 
-                   
-                   Grid.Row="5" 
-                   Grid.Column="1"/>
-
-                <Label Text="Fecha Nacimiento:"
-                   Style="{StaticResource EtiquetaNegrita}"
-                   Grid.Row="6" 
-                   Grid.Column="0" 
-                   FontAttributes="Bold"/>
-
-                <Label x:Name="lblFechaNacimiento"    
-                   Grid.Row="6" 
-                   Grid.Column="1"/>
-
-
-                <Label Text="Salario:" 
-                   Style="{StaticResource EtiquetaNegrita}"
-                   Grid.Row="7" 
-                   Grid.Column="0" 
-                   FontAttributes="Bold"/>
-
-                <Label x:Name="lblSalario" 
+                <Label x:Name="lblPais" 
                    Text="Aquí se mostrarán los datos ingresados"
-                   Grid.Row="7" 
+                   Grid.Row="5" 
                    Grid.Column="1"/>
 
 
-                <Label Text="Aporte IESS:" 
+                <Label Text="Ciudad:" 
                    Style="{StaticResource EtiquetaNegrita}"
-                   Grid.Row="8" 
+                   Grid.Row="6" 
                    Grid.Column="0" 
                    FontAttributes="Bold"/>
 
-                <Label x:Name="lblAporte" 
+                <Label x:Name="lblCiudad" 
                    
-                   Grid.Row="8" 
+                   Grid.Row="6" 
                    Grid.Column="1"/>
+                
+                <Label Text="MONTO INICIAL:" 
+    Style="{StaticResource EtiquetaNegrita}"
+    Grid.Row="7" 
+    Grid.Column="0" 
+    FontAttributes="Bold"/>
+
+                <Label x:Name="lblMonto" 
+    
+    Grid.Row="7" 
+    Grid.Column="1"/>
+
+                <Label Text="MONTO MENSUAL:" 
+Style="{StaticResource EtiquetaNegrita}"
+Grid.Row="8" 
+Grid.Column="0" 
+FontAttributes="Bold"/>
+
+                <Label x:Name="lblMontoM" 
+
+Grid.Row="8" 
+Grid.Column="1"/>
+                <Label Text="pago total:" 
+Style="{StaticResource EtiquetaNegrita}"
+Grid.Row="9" 
+Grid.Column="0" 
+FontAttributes="Bold"/>
+
+                <Label x:Name="lblpt" 
+
+Grid.Row="9" 
+Grid.Column="1"/>
 
             </Grid>
             <Button
             Style="{StaticResource BotonAzul}"
-            x:Name="btnExportar"
-            Text="Exportar"
-            Clicked="btnExportar_Clicked"
+            x:Name="btnCerrar"
+            Text="Cerrar"
+            
             />
 
         </VerticalStackLayout>

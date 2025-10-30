@@ -1,5 +1,6 @@
 namespace wsimbanaExamenS4.Views;
 
+
 public partial class vLogin : ContentPage
 {
 	public vLogin()
@@ -7,11 +8,12 @@ public partial class vLogin : ContentPage
 		InitializeComponent();
 	}
     private void OnLoginClicked(object sender, EventArgs e)
-    {
+    { 
+      
         string usuario = usuarioEntry.Text?.Trim();
         string clave = claveEntry.Text;
 
-        if (usuario == "admin" && clave == "1234")
+        if (usuario == "estudiante" && clave == "moviles" || usuario == "uisrael" && clave == "2025")
         {
             errorLabel.IsVisible = false;
             DisplayAlert("Bienvenido", $"Hola {usuario}", "OK");

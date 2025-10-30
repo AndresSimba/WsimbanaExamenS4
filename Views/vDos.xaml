@@ -7,7 +7,7 @@
     <ContentPage.Resources>
         <Style TargetType="Label">
             <Setter Property="FontSize" Value="20" />
-            <Setter Property="TextColor" Value="AntiqueWhite" />
+            <Setter Property="TextColor" Value="Black" />
             <Setter Property="FontAttributes" Value="Bold" />
         </Style>
         <Style TargetType="Button">
@@ -19,69 +19,157 @@
         <VerticalStackLayout
         Padding="20"
         Spacing="20">
-
             <Label 
-            Text="Vista Registro"
-            VerticalOptions="Center" 
-            HorizontalOptions="Center" />
-            <Image
-    Source="logo_vertical_2020.png"
-    WidthRequest="150"
-    HeightRequest="150"/>
+        Text="Vista Registro"
+        VerticalOptions="Center" 
+        HorizontalOptions="Center" />
+
             <Label
-                x:Name="lblusuarioLog"
-                TextColor="Green"
-                FontSize="20"
-                />
-            <Label 
-                Text="DATOS PERSONALES"/>
-            <Picker 
-            x:Name="pckIdentificacion"
-            Title="Seleccione una opción"
-            SelectedIndexChanged="pckIdentificacion_SelectedIndexChanged">
-                <Picker.Items>
-                    <x:String>CI</x:String>
-                    <x:String>RUC</x:String>
-                    <x:String>Pasaporte</x:String>
-                </Picker.Items>
-            </Picker>
-
-            <Entry
-                x:Name="txtDocumento"
-                Placeholder="Ingresa el número documento"
-                TextChanged="txtDocumento_TextChanged"
+            x:Name="lblusuarioLog"
+            TextColor="Green"
+            FontSize="20"
             />
+            <Grid 
+   
+RowSpacing="20"
+Padding="20"
+      >
 
-            <Entry 
+                <Grid.RowDefinitions>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                    <RowDefinition/>
+
+                </Grid.RowDefinitions>
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition />
+                    <ColumnDefinition />
+                </Grid.ColumnDefinitions>
+
+                
+                <Label 
+                Text="DATOS PERSONALES"/>
+                <Label Text="FECHA:" 
+   Style="{StaticResource EtiquetaNegrita}"
+   Grid.Row="1" 
+   Grid.Column="0" 
+   FontAttributes="Bold"/>
+                <DatePicker Grid.Row="1" 
+ Grid.Column="2" 
+                    x:Name="pckFecha">
+
+                </DatePicker>
+
+                <Label Text="PAIS:" 
+   Style="{StaticResource EtiquetaNegrita}"
+   Grid.Row="2" 
+   Grid.Column="0" 
+   FontAttributes="Bold"/>
+                <Picker
+                    Grid.Row="2" 
+Grid.Column="1" 
+            x:Name="pckPais"
+            Title="Seleccione una opción"
+            SelectedIndexChanged="pckFecha_SelectedIndexChanged">
+                    <Picker.Items>
+                        <x:String>ECUADOR</x:String>
+                        <x:String>COLOMBIA</x:String>
+                        <x:String>PERU</x:String>
+
+                    </Picker.Items>
+                </Picker>
+
+                <Label Text="CIUDAD:" 
+   Style="{StaticResource EtiquetaNegrita}"
+   Grid.Row="3" 
+   Grid.Column="0" 
+   FontAttributes="Bold"/>
+                <Picker
+                    Grid.Row="3" 
+Grid.Column="1" 
+            x:Name="pckCiudad"
+            Title="Seleccione una opción"
+            SelectedIndexChanged="pckFecha_SelectedIndexChanged">
+                    <Picker.Items>
+                        <x:String>QUTO</x:String>
+                        <x:String>LIMA</x:String>
+                        <x:String>MEDELLIN</x:String>
+
+                    </Picker.Items>
+                </Picker>
+               <Label Text="MONTO INICIAL:" 
+   Style="{StaticResource EtiquetaNegrita}"
+   Grid.Row="4" 
+   Grid.Column="0" 
+   FontAttributes="Bold"/>
+                <Entry 
+x:Name="txtMonto"
+Placeholder="Ingresa monto inicio"
+                     Grid.Row="4" 
+ Grid.Column="1" 
+                
+/>
+                <Button
+                    x:Name="btnCalularMonto"
+                    Text="Calcular Monto"
+                    Grid.Row="5" 
+Grid.Column="0" 
+                    Clicked="btnCalularMonto_Clicked"/>
+
+                <Entry 
+x:Name="txtMontoCalculado"
+                     Grid.Row="5" 
+ Grid.Column="1" />
+
+            </Grid>
+            <Grid 
+ 
+   
+RowSpacing="20"
+Padding="20"
+      >
+
+                <Grid.RowDefinitions>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                </Grid.RowDefinitions>
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition />
+                    <ColumnDefinition />
+                    <ColumnDefinition/>
+                </Grid.ColumnDefinitions>
+                <Entry 
             x:Name="txtNombres"
             Placeholder="Ingresa los Nombres"
+             Grid.Row="0" 
+Grid.Column="0"        
             />
 
-            <Entry 
+                <Entry 
             x:Name="txtApellidos"
             Placeholder="Ingresa los Apellidos"
+                    Grid.Row="0" 
+Grid.Column="1" 
             />
 
-            <DatePicker 
-            x:Name="pckdFecha"
-            />
-
-            <Entry 
-            x:Name="txtCorreo"
-            Placeholder="Ingresa el Correo"
-            Keyboard="Email"
-            />
-
-            <Entry 
-            x:Name="txtSalario"
+                <Entry 
+            x:Name="txtedad"
             Placeholder="Ingresa el Salario"
+                    Grid.Row="0" 
+Grid.Column="2" 
             />
-
+            </Grid>
             <Button 
             x:Name="btnCalcular"
             Text="Presentar calculo"
             Clicked="btnCalcular_Clicked"
             />
+                
         </VerticalStackLayout>
     </ScrollView>
 </ContentPage>
