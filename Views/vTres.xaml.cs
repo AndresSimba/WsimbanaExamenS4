@@ -36,39 +36,10 @@ public partial class vTres : ContentPage
 
     }
 
-    //private async void btnExportar_Clicked(object sender, EventArgs e)
-    //{
-    //    string tipoDocumento = lbltipoDocumento.Text;
-    //    string numeroDocumento = lblDocumento.Text;
-    //    string nombres = lblNombres.Text;
-    //    string apellidos = lblApellidos.Text;
-    //    string correo = lblCorreo.Text;
-    //    string fechaNacimiento = lblFechaNacimiento.Text;
-    //    string salario = lblSalario.Text;
-    //    string aporte = lblAporte.Text;
+    private void btnCerrar_Clicked(object sender, EventArgs e)
+    {
+        Navigation.PushAsync(new vLogin());
+    }
 
-    //    string Exportar =
-    //        $"Tipo de Documento: {tipoDocumento}\n" +
-    //        $"Número de Documento: {numeroDocumento}\n" +
-    //        $"Nombres: {nombres}\n" +
-    //        $"Apellidos: {apellidos}\n" +
-    //        $"Correo: {correo}\n" +
-    //        $"Fecha de Nacimiento: {fechaNacimiento}\n" +
-    //        $"Salario: {salario}\n" +
-    //        $"Aporte: {aporte}\n\n";
-
-    //    try
-    //    {
-    //        string rutaProyecto = Directory.GetParent(AppContext.BaseDirectory).Parent.Parent.Parent.FullName;
-    //        string rutaArchivo = Path.Combine(rutaProyecto, "DatosExportados.txt");
-
-    //        File.WriteAllText(rutaArchivo, Exportar);
-    //        await DisplayAlert("Éxito", $"Archivo guardado en:\n{rutaArchivo}", "OK");
-    //    }
-    //    catch (Exception ex)
-    //    {
-    //        await DisplayAlert("Error", $"No se pudo guardar el archivo: {ex.Message}", "OK");
-    //    }
-    //}
 
 }

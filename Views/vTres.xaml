@@ -19,7 +19,7 @@
     <ScrollView>
         <VerticalStackLayout
         Spacing="20"
-        Padding="20">|  
+        Padding="20">
             <Grid 
          
       RowSpacing="20"
@@ -159,7 +159,7 @@ Grid.Column="1"/>
             Style="{StaticResource BotonAzul}"
             x:Name="btnCerrar"
             Text="Cerrar"
-            
+            Clicked="btnCerrar_Clicked"
             />
 
         </VerticalStackLayout>

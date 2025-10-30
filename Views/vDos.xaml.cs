@@ -20,10 +20,10 @@ public partial class vDos : ContentPage
             string nombres = txtNombres.Text;
             string apellidos = txtApellidos.Text;
             string edad = txtedad.Text.ToString();
-            string monto = txtMonto.ToString();
- 
-            
-            await Navigation.PushAsync(new vTres(fecha, Pais, ciudad, nombres , apellidos, edad, monto));
+        string monto = txtMonto.Text.ToString();
+
+
+        await Navigation.PushAsync(new vTres(fecha, Pais, ciudad, nombres , apellidos, edad, monto));
 
 
        
